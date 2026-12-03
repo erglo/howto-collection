@@ -51,3 +51,13 @@ git remote show origin
 # "It lists the URL for the remote repository as well as the
 # tracking branch information." [2]
 ```
+
+## Update local branch list (refs)
+
+```bash
+# Update all local remotely tracked branches at once, if
+# branches in remote repository have been deleted
+$ git remote update --prune
+# or
+$ git remote prune <remote-branch-name>
+```
