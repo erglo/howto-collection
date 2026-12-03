@@ -1,7 +1,8 @@
 {
     "recommendations": [
-        "davidanson.vscode-markdownlint",
+        "bierner.markdown-checkbox",
         "bierner.markdown-emoji",
+        "davidanson.vscode-markdownlint",
         "streetsidesoftware.code-spell-checker"
     ]
 }

@@ -1,0 +1,7 @@
+{
+    // REF.: <https://code.visualstudio.com/Docs/languages/markdown#_extending-the-markdown-preview>
+    "[markdown]": {
+        // Keep trailing whitespace in order to create hard line breaks
+        "files.trimTrailingWhitespace": false
+    }
+}
