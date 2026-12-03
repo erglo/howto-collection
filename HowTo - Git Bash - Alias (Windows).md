@@ -16,7 +16,7 @@ $ alias
 
 ```bash
 $ explorer C:/Program\ Files/Git/etc/profile.d/
-# Edith `aliases.sh` in administrator mode
+# Edit `aliases.sh` in administrator mode
 ```
 
 **Note:**  
